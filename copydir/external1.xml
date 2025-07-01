@@ -1,0 +1,14 @@
+<include>
+    <gateway name="9af51f38-bc19-4879-b555-bcec0972f364">
+        <param name="username" value="21251744460601"/>
+        <param name="password" value="zeIOFxK5"/>
+        <param name="from-user" value="21251744460601"/>
+        <param name="from-domain" value="155219.voice.plusofon.ru"/>
+        <param name="proxy" value="155219.voice.plusofon.ru"/>
+        <param name="register" value="true"/>
+        <param name="register-transport" value="udp"/>
+        <param name="expire-seconds" value="600"/>
+        <param name="retry-seconds" value="30"/>
+        <param name="context" value="incoming-default"/>
+    </gateway>
+</include>
