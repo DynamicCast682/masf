@@ -15,6 +15,7 @@ request = {
 ```python
 response = {
   "call_id": "", # индетефикатор по которому будет отсылаться результаты звонка
+  "scenario_unique_hash": "",
   "instructions": "Openai struct",
   "conversation": "Openai struct"
 }
